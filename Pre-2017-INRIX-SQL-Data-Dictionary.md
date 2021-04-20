@@ -57,3 +57,19 @@ INRIX speed dataset of one-minute pre-2017 data, only 2016 currently loaded
 | `[day]` | day time period ID |
 | `[day_period_start]` | day time period start |
 | `[day_period_end]` | day time period end |
+
+### [inrix].[tmc_metadata_pre2017]
+INRIX pre-2017 TMC metadata table
+| Field | Description | 
+| --- | --- |
+| `[metadata_date]` | date of TMC metadata data |
+| `[tmc_code]` | INRIX TMC network link ID |
+| `[road]` | road name |
+| `[direction]` | direction |
+| `[intersection]` | intersection name |
+| `[state]` | state location |
+| `[county]` | county location |
+| `[zip]` | zipcode location |
+| `[miles]` | length of TMC network link (miles) |
+| `[road_order]` | ??? |
+| `[shape]` | geometry of TMC network link in EPSG:2230 |
