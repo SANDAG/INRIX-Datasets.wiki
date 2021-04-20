@@ -26,7 +26,7 @@ To run the Python project
 ## SQL Tables
 | Name | Description | 
 | --- | --- |
-| `[inrix].[highway_coverage_xref_pre2017]` | manual lookup table of pre 2016 (2015?) TMC links and SANDAGs (2015?) highway coverage links |
+| `[inrix].[highway_coverage_xref_pre2017]` | manual lookup table of pre 2016 (2015?) TMC links and SANDAGs (2015?) highway network links |
 | `[inrix].[holiday]` | holiday date table |
 | `[inrix].[speed_data_pre2017]` | INRIX speed dataset pre-2017 data |
 | `[inrix].[time_min1_xref]` | 1-minute time period cross-reference |
