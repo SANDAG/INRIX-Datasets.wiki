@@ -19,14 +19,14 @@ To run the Python project
 ## Data
 | File | Description|
 | --- | --- |
-| `tmcGeoPre2016.csv` | geo-spatial INRIX TMC network (pre-2016, assumed 2015) |
-| `tmcHwyCovXRef2015.csv` | manually created cross-reference between INRIX TMC network and SANDAG's highway network (assumed 2015) |
+| `tmcGeo2016.csv` | geo-spatial INRIX TMC network (assumed 2016) |
+| `tmcHwyCovXRef2016.csv` | manually created cross-reference between INRIX TMC network and SANDAG's highway network (assumed 2016) |
 
 
 ## SQL Tables
 | Name | Description | 
 | --- | --- |
-| `[inrix].[highway_coverage_xref_pre2017]` | manual lookup table of pre 2016 (2015?) TMC links and SANDAGs (2015?) highway network links |
+| `[inrix].[highway_coverage_xref_pre2017]` | manual lookup table of pre 2017 (2016?) TMC links and SANDAGs (2016?) highway network links |
 | `[inrix].[holiday]` | holiday date table |
 | `[inrix].[speed_data_pre2017]` | INRIX speed dataset pre-2017 data |
 | `[inrix].[time_min1_xref]` | 1-minute time period cross-reference |
