@@ -51,18 +51,24 @@ INRIX speed dataset of fifteen-minute 2019 data, years 2014-2019 loaded
 | `[day_period_start]` | day time period start |
 | `[day_period_end]` | day time period end |
 
-### [inrix].[tmc_metadata_pre2017]
-INRIX pre-2017 TMC metadata table
+### [inrix].[xdseg_metadata]
+INRIX 2019 XD segment metadata table
 | Field | Description | 
 | --- | --- |
-| `[metadata_date]` | date of TMC metadata data |
-| `[tmc_code]` | INRIX TMC network link ID |
-| `[road]` | road name |
-| `[direction]` | direction |
-| `[intersection]` | intersection name |
-| `[state]` | state location |
+| `[segment_id]` | table surrogate key |
+| `[vintage]` | year of the XD network downloaded |
+| `[xdsegid]` | INRIX XD segment network link ID |
+| `[frc]` | ??? |
+| `[road_number]` | ??? |
+| `[road_name]` | road name |
 | `[county]` | county location |
-| `[zip]` | zipcode location |
-| `[miles]` | length of TMC network link (miles) |
-| `[road_order]` | ??? |
-| `[shape]` | geometry of TMC network link in EPSG:2230 |
+| `[district]` | district location |
+| `[miles]` | length of network link (miles) |
+| `[lanes]` | number of lanes on network link |
+| `[slip_road]` | ??? |
+| `[special_road]` | ??? |
+| `[road_list]` | ??? |
+| `[slip_road]` | ??? |
+| `[bearing]` | ??? |
+| `[xdgroup]` | ??? |
+| `[shape]` | geometry of XD segment network link in EPSG:2230 |
