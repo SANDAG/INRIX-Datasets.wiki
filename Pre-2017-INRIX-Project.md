@@ -3,7 +3,7 @@ The Pre-2017 INRIX project contains SQL objects and a Python project.
 To run the Python project
 * Pull the INRIX-Datasets repository from GitHub into your local environment
 * Checkout the remote branch associated with pre-2017 INRIX data-sets
-* Update the settings.py file located in the python folder to point at the correct SQL Server instance and database containing the inrix SQL objects created by the inrixObjects.sql file in the sql folder
+* Update the settings.py file located in the python folder to point at the correct SQL Server instance and database containing the INRIX SQL objects created by the inrixObjects.sql file in the sql folder
 * Update the settings.py file located in the python folder with the desired full path of the folder containing the pre-2017 INRIX zip archives
 * Use the environment.yml file located in the python folder to create the inrixLoadPre2017 Python virtual environment and set as the project interpreter
 * Run main.py from the python folder as the working directory
@@ -11,9 +11,9 @@ To run the Python project
 ## Python
 | File | Description | 
 | --- | --- |
-| `environment.yml` | conda environment used to run inrix python files |
-| `main.py` | orchestrator file used to load inrix datasets to the database environment |
-| `settings.py` | settings file used to run inrix python files |
+| `environment.yml` | conda environment used to run INRIX python files |
+| `main.py` | orchestrator file used to load INRIX datasets to the database environment |
+| `settings.py` | settings file used to run INRIX python files |
 
 
 ## Data
