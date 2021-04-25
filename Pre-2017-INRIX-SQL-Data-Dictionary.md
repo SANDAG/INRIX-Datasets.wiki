@@ -1,12 +1,10 @@
 ### [inrix].[highway_coverage_xref_pre2017]
-manual lookup table of pre-2016 (2015?) TMC links and SANDAGs (2015?) highway network links
+manual lookup table of pre-2017 (2016?) TMC links and SANDAGs (2016?) highway network links
 | Field | Description | 
 | --- | --- |
 | `[tmc_code]` | INRIX TMC network link ID |
 | `[hwycov_id]` | SANDAG highway network link ID  |
-| `[tmc_length]` | length of the TMC link (feet) |
 | `[overlap_length]` | length of the TMC link (feet) overlapped by the matched SANDAG highway network link |
-| `[overlap_proportion]` | proportion of the total TMC link length overlapped b the matched SANDAG highway network link |
 
 ### [inrix].[holiday]
 holiday date lookup table
