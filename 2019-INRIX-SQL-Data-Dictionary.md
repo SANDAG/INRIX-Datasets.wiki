@@ -58,7 +58,7 @@ INRIX 2019 XD segment metadata table
 | `[segment_id]` | table surrogate key |
 | `[vintage]` | year of the XD network downloaded |
 | `[xdsegid]` | INRIX XD segment network link ID |
-| `[frc]` | functional road classification (1 = National Interstates, 2 = Regional Highways and Expressways, 3 = Arterials, 4 = Collector Roads, 5+ =  Local Roads |
+| `[frc]` | functional road classification (1 = National Interstates, 2 = Regional Highways and Expressways, 3 = Arterials, 4 = Collector Roads, 5+ =  Local Roads) |
 | `[road_number]` | ??? |
 | `[road_name]` | road name |
 | `[county]` | county location |
