@@ -68,7 +68,6 @@ INRIX 2019 XD segment metadata table
 | `[slip_road]` | ??? |
 | `[special_road]` | ??? |
 | `[road_list]` | ??? |
-| `[slip_road]` | ??? |
 | `[bearing]` | ??? |
 | `[xdgroup]` | ??? |
 | `[shape]` | geometry of XD segment network link in EPSG:2230 |
