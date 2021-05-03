@@ -67,8 +67,7 @@ INRIX 2019 XD segment metadata table for OpenStreetMap-based network
 | `[lanes]` | number of lanes on network link |
 | `[slip_road]` | slip road is rolled up from the underlying roads, if any portion of the road is a slip road (usually ramps) then slip road is indicated, in some cases a small portion of the CSeg is considered to be part of a named road so it takes the name rather than leaving the road name blank |
 | `[special_road]` | includes roads, portions of a road, intersections of a road, or the ends of a road that are parts of the vehicular highway system and have separately identifiable characteristics (i.e. cul-de-sacs, traffic circles, access ramps, service drives, etc...) |
-| `[road_list]` | XD segments can extend from one named road to another, when this occurs all primary road names are joined together 
-for reference |
+| `[road_list]` | XD segments can extend from one named road to another, when this occurs all primary road names are joined together for reference |
 | `[bearing]` | ??? |
 | `[xdgroup]` | a specialized XD grouping set is used to assist with pulling long corridors, where the existing linear (which is used for 
 other purposes) does not cover it |
