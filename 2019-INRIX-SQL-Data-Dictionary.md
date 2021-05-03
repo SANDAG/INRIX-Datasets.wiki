@@ -52,22 +52,24 @@ INRIX speed dataset of fifteen-minute 2019 data, years 2014-2019 loaded
 | `[day_period_end]` | day time period end |
 
 ### [inrix].[xdseg_metadata]
-INRIX 2019 XD segment metadata table
+INRIX 2019 XD segment metadata table for OpenStreetMap-based network
 | Field | Description | 
 | --- | --- |
 | `[segment_id]` | table surrogate key |
 | `[vintage]` | year of the XD network downloaded |
 | `[xdsegid]` | INRIX XD segment network link ID |
-| `[frc]` | functional road classification (1 = National Interstates, 2 = Regional Highways and Expressways, 3 = Arterials, 4 = Collector Roads, 5+ =  Local Roads) |
-| `[road_number]` | ??? |
+| `[frc]` | functional road classification (0 = Motorways and trunk roads and their links/ramps, 1 = Primary roads and their links/ramps, 2 = Secondary roads and their links/ramps, 3 = Tertiary roads, 4 = All other roads) |
+| `[road_number]` | the commonly accepted numbering for the road section (i.e. “65” for Interstate 65) |
 | `[road_name]` | road name |
 | `[county]` | county location |
 | `[district]` | district location |
 | `[miles]` | length of network link (miles) |
 | `[lanes]` | number of lanes on network link |
-| `[slip_road]` | ??? |
-| `[special_road]` | ??? |
-| `[road_list]` | ??? |
+| `[slip_road]` | slip road is rolled up from the underlying roads; if any portion of the road is a slip road (usually ramps), then slip road is indicated, in some cases a small portion of the CSeg is considered to be part of a named road so it takes the name rather than leaving the road name blank |
+| `[special_road]` | includes roads, portions of a road, intersections of a road, or the ends of a road that are parts of the vehicular highway system and have separately identifiable characteristics (i.e. cul-de-sacs, traffic circles, access ramps, service drives, etc...) |
+| `[road_list]` | XD segments can extend from one named road to another; when this occurs, all primary road names are joined together 
+for reference |
 | `[bearing]` | ??? |
-| `[xdgroup]` | ??? |
+| `[xdgroup]` | a specialized XD grouping set is used to assist with pulling long corridors, where the existing linear (which is used for 
+other purposes) does not cover it |
 | `[shape]` | geometry of XD segment network link in EPSG:2230 |
