@@ -61,13 +61,13 @@ INRIX 2019 XD segment metadata table for OpenStreetMap-based network
 | `[frc]` | functional road classification (0 = Motorways and trunk roads and their links/ramps, 1 = Primary roads and their links/ramps, 2 = Secondary roads and their links/ramps, 3 = Tertiary roads, 4 = All other roads) |
 | `[road_number]` | the commonly accepted numbering for the road section (i.e. “65” for Interstate 65) |
 | `[road_name]` | road name |
-| `[county]` | county location |
-| `[district]` | district location |
+| `[county]` | county name location |
+| `[district]` | Sub-county administrative area or neighborhood, where available |
 | `[miles]` | length of network link (miles) |
 | `[lanes]` | number of lanes on network link |
 | `[slip_road]` | slip road is rolled up from the underlying roads, if any portion of the road is a slip road (usually ramps) then slip road is indicated, in some cases a small portion of the CSeg is considered to be part of a named road so it takes the name rather than leaving the road name blank |
 | `[special_road]` | includes roads, portions of a road, intersections of a road, or the ends of a road that are parts of the vehicular highway system and have separately identifiable characteristics (i.e. cul-de-sacs, traffic circles, access ramps, service drives, etc...) |
 | `[road_list]` | XD segments can extend from one named road to another, when this occurs all primary road names are joined together for reference |
-| `[bearing]` | ??? |
-| `[xdgroup]` | a specialized XD grouping set is used to assist with pulling long corridors, where the existing linear (which is used for other purposes) does not cover it |
+| `[bearing]` | Approximate overall direction of road that XD is a part of (N, S, E, W) |
+| `[xdgroup]` | Grouping to determine Bearing (see previous field definition) |
 | `[shape]` | geometry of XD segment network link in EPSG:2230 |
