@@ -22,10 +22,11 @@ To run the Python project
 | `USA_California.zip` | zipped INRIX XD-based segment shape file |
 
 
-## SQL Tables
+## SQL Objects
 | Name | Description | 
 | --- | --- |
 | `[inrix].[holiday]` | holiday date table |
+| `[inrix].[sp_agg_speed_data_pre2017]` | aggregator of 15-minute INRIX speed dataset |
 | `[inrix].[speed_15min]` | 15-minute INRIX speed dataset |
-| `[inrix].[time_min1_xref]` | 1-minute time period cross-reference |
+| `[inrix].[time_min15_xref]` | 15-minute time period cross-reference |
 | `[inrix].[xdseg_metadata]` | INRIX XD-based segment metadata|
