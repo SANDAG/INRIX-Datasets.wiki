@@ -23,11 +23,12 @@ To run the Python project
 | `tmcHwyCovXRef2016.csv` | manually created cross-reference between INRIX TMC network and SANDAG's highway network (assumed 2016) |
 
 
-## SQL Tables
+## SQL Objects
 | Name | Description | 
 | --- | --- |
 | `[inrix].[highway_coverage_xref_pre2017]` | manual lookup table of pre 2017 (2016?) TMC links and SANDAGs (2016?) highway network links |
 | `[inrix].[holiday]` | holiday date table |
+| `[inrix].[sp_agg_speed_data_pre2017]` | aggregator of INRIX speed dataset pre-2017 data |
 | `[inrix].[speed_data_pre2017]` | INRIX speed dataset pre-2017 data |
 | `[inrix].[time_min1_xref]` | 1-minute time period cross-reference |
 | `[inrix].[tmc_metadata_pre2017]` | INRIX pre-2017 TMC metadata table|
